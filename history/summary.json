@@ -9,15 +9,13 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.99%",
+    "uptimeYear": "100.00%",
     "time": 314,
-    "timeDay": 425,
-    "timeWeek": 327,
-    "timeMonth": 342,
-    "timeYear": 314,
-    "dailyMinutesDown": {
-      "2025-12-17": 19
-    }
+    "timeDay": 427,
+    "timeWeek": 341,
+    "timeMonth": 351,
+    "timeYear": 315,
+    "dailyMinutesDown": {}
   },
   {
     "name": "notion-widgets.ambler.kr",
@@ -29,15 +27,13 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.99%",
+    "uptimeYear": "100.00%",
     "time": 324,
-    "timeDay": 375,
-    "timeWeek": 405,
-    "timeMonth": 355,
+    "timeDay": 319,
+    "timeWeek": 396,
+    "timeMonth": 358,
     "timeYear": 318,
-    "dailyMinutesDown": {
-      "2025-12-17": 19
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "discord-ifttt.ambler.kr",
@@ -49,15 +45,13 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.99%",
-    "time": 320,
-    "timeDay": 424,
-    "timeWeek": 346,
-    "timeMonth": 396,
-    "timeYear": 327,
-    "dailyMinutesDown": {
-      "2025-12-17": 19
-    }
+    "uptimeYear": "100.00%",
+    "time": 321,
+    "timeDay": 354,
+    "timeWeek": 355,
+    "timeMonth": 397,
+    "timeYear": 328,
+    "dailyMinutesDown": {}
   },
   {
     "name": "calendar-svg.ambler.kr",
@@ -69,15 +63,13 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.99%",
-    "time": 293,
-    "timeDay": 350,
-    "timeWeek": 361,
-    "timeMonth": 322,
+    "uptimeYear": "100.00%",
+    "time": 292,
+    "timeDay": 235,
+    "timeWeek": 337,
+    "timeMonth": 320,
     "timeYear": 300,
-    "dailyMinutesDown": {
-      "2025-12-17": 19
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "github-readme-stats.ambler.kr",
@@ -89,15 +81,13 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.99%",
-    "time": 1450,
-    "timeDay": 2113,
-    "timeWeek": 1614,
-    "timeMonth": 1871,
-    "timeYear": 1571,
-    "dailyMinutesDown": {
-      "2025-12-17": 19
-    }
+    "uptimeYear": "100.00%",
+    "time": 1451,
+    "timeDay": 2078,
+    "timeWeek": 1646,
+    "timeMonth": 1876,
+    "timeYear": 1570,
+    "dailyMinutesDown": {}
   },
   {
     "name": "rsshub.ambler.kr",
@@ -109,14 +99,12 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.99%",
-    "time": 2913,
+    "uptimeYear": "100.00%",
+    "time": 2919,
     "timeDay": 3839,
-    "timeWeek": 3318,
-    "timeMonth": 3532,
-    "timeYear": 3207,
-    "dailyMinutesDown": {
-      "2025-12-17": 19
-    }
+    "timeWeek": 3392,
+    "timeMonth": 3538,
+    "timeYear": 3214,
+    "dailyMinutesDown": {}
   }
 ]
